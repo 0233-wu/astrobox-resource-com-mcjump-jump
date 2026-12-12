@@ -1,0 +1,81 @@
+{
+  "item": {
+    "id": "com.mcjump.jump",
+    "restype": "quick_app",
+    "name": "方块跳跃",
+    "description": "方块跳跃(免费)\n\n1.一款我的世界风格跳一跳游戏,由@守护方块工开发,@HugeSaltyfish代发",
+    "preview": [
+      "media/4CF3FA70E0C1B44B4BF6C3725D2DE597.jpg",
+      "media/4A2AAF17F7C1BE4A0E42DE87D38174DA.jpg",
+      "media/7A7910F811AF8412D9A0A2B31E63DB4E.jpg",
+      "media/7ED75677EFA0987388293311E15A06FD.jpg"
+    ],
+    "icon": "media/670988191EC5CBC2ABC17387FE7BF501.jpg",
+    "cover": "media/2052F05BD75F155D7124AC42022A8921.jpg",
+    "author": [
+      {
+        "name": "bandbbs_1268268",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "2.17.14",
+      "file_name": "downloads/方块跳跃2.17.14(5).rpk",
+      "versionCode": 3049
+    },
+    "xmb9p": {
+      "version": "2.17.14",
+      "file_name": "downloads/方块跳跃2.17.14(5).rpk",
+      "versionCode": 3049
+    },
+    "xmb10p": {
+      "version": "2.17.14",
+      "file_name": "downloads/方块跳跃2.17.14(5).rpk",
+      "versionCode": 3049
+    },
+    "xmrw5xring": {
+      "version": "2.17.14",
+      "file_name": "downloads/方块跳跃2.17.14(5).rpk",
+      "versionCode": 3049
+    },
+    "xmrw6": {
+      "version": "2.17.14",
+      "file_name": "downloads/方块跳跃2.17.14(5).rpk",
+      "versionCode": 3049
+    },
+    "xmws3": {
+      "version": "2.17.14",
+      "file_name": "downloads/方块跳跃2.17.14(5).rpk",
+      "versionCode": 3049
+    },
+    "xmws4xring": {
+      "version": "2.17.14",
+      "file_name": "downloads/方块跳跃2.17.14(5).rpk",
+      "versionCode": 3049
+    },
+    "xmws441": {
+      "version": "2.17.14",
+      "file_name": "downloads/方块跳跃2.17.14(5).rpk",
+      "versionCode": 3049
+    },
+    "xmws4": {
+      "version": "2.17.14",
+      "file_name": "downloads/方块跳跃2.17.14(5).rpk",
+      "versionCode": 3049
+    },
+    "xmws541": {
+      "version": "2.17.14",
+      "file_name": "downloads/方块跳跃2.17.14(5).rpk",
+      "versionCode": 3049
+    },
+    "xmws5": {
+      "version": "2.17.14",
+      "file_name": "downloads/方块跳跃2.17.14(5).rpk",
+      "versionCode": 3049
+    }
+  },
+  "ext": {}
+}
